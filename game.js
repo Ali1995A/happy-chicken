@@ -11,7 +11,6 @@
   const ctx = canvas.getContext("2d", { alpha: false });
 
   const oddCounterEl = document.getElementById("oddCounter");
-  const rotateHintEl = document.getElementById("rotateHint");
 
   /** @type {{x:number,y:number,bornAt:number,laidAt:number,size:number,shade:number}[]} */
   const eggs = [];
@@ -168,10 +167,6 @@
     canvas.height = Math.floor(viewH * dpr);
 
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-    // Landscape hint (do not hard-lock; just prompt).
-    const isPortrait = viewH > viewW;
-    rotateHintEl.hidden = !isPortrait;
 
     if (!player.seeded) {
       player.x = viewW * 0.7;

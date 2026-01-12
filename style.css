@@ -58,16 +58,3 @@ body {
   letter-spacing: 0.6px;
   padding: 2px 10px;
 }
-
-#rotateHint {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 20;
-  padding: 14px 18px;
-  border-radius: 14px;
-  background: rgba(0, 0, 0, 0.6);
-  color: #fff;
-  font-size: 16px;
-}
